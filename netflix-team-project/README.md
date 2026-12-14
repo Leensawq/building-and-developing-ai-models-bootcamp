@@ -1,4 +1,4 @@
-# Netflix Team Project
+# Netflix ML Capstone
 
 Tuwaiq AI Bootcamp capstone exploring the Netflix US catalogue, classifying titles with IMDb ratings of 7 or higher, and clustering titles by their features.
 
